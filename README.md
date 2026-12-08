@@ -34,13 +34,18 @@ Uygulama açıldığında API üzerinden kapak görseli bulunan 200 kitaba kadar
 Projeyi çalıştırabilmek için bilgisayarınızda Flutter SDK ve Git kurulu olmalıdır.
 
 1. Projeyi klonlayın
+```bash
   git clone https://github.com/EmirhanKzlts/softwarepersona-flutter-project.git
-
-2. Proje dizinine geçin
+```
+3. Proje dizinine geçin
+```bash
   cd softwarepersona-flutter-project
-
-3. Bağımlılıkları yükleyin
+```
+5. Bağımlılıkları yükleyin
+```bash
   flutter pub get
-
-4. Uygulamayı çalıştırın
+```
+7. Uygulamayı çalıştırın
+```bash
   flutter run
+```
