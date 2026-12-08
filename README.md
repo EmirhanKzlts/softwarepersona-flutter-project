@@ -44,28 +44,34 @@ Uygulama açıldığında API üzerinden kapak görseli bulunan 200 kitaba kadar
   git clone https://github.com/EmirhanKzlts/softwarepersona-flutter-project.git
 ```
 
-3. Proje dizinine geçin
+2. Proje dizinine geçin
 ```bash
   cd softwarepersona-flutter-project
 ```
 
-5. Bağımlılıkları yükleyin
+3. Bağımlılıkları yükleyin
 ```bash
   flutter pub get
 ```
 
-6. Android Emulator'ü başlatın
-Android Studio üzerinden Device Manager bölümüne giderek bir Android Emulator oluşturun ve başlatın.
+4. Android Emulator'ü oluşturun
+Android Studio üzerinden Device Manager bölümüne giderek bir Android Emulator oluşturun. Mevcut bir emülatörünüz varsa bu adımı atlayabilirsiniz.
 
-7. Kullanılabilir cihazları listeleyin
+5. Kullanılabilir emülatörleri listeleyin
 ```bash
 flutter emulators
 ```
 
-8. Uygulamayı çalıştırın
+6. Emülatorü çalıştırın
 
 ```bash
 flutter emulators --launch <emulator_id>
+```
+
+7. Uygulamayı çalıştırın
+Emülatör tamamen açıldıktan sonra aşağıdaki komutu çalıştırın.
+```bash
+flutter run
 ```
 
 ## Önemli Notlar
