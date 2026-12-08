@@ -67,3 +67,8 @@ flutter emulators
 ```bash
 flutter emulators --launch <emulator_id>
 ```
+
+## Önemli Notlar
+- Uygulamanın Android Emulator veya fiziksel Android cihaz üzerinde çalıştırılması önerilmektedir.
+- Kitap verilerinin ve kapak görsellerinin yüklenebilmesi için internet bağlantısı gereklidir.
+- Web ortamında Gutendex API bağlantısında zaman zaman gecikmeler ve bağlantı sorunları yaşanabilmektedir.
