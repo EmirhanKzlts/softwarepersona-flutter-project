@@ -72,3 +72,25 @@ flutter emulators --launch <emulator_id>
 - Uygulamanın Android Emulator veya fiziksel Android cihaz üzerinde çalıştırılması önerilmektedir.
 - Kitap verilerinin ve kapak görsellerinin yüklenebilmesi için internet bağlantısı gereklidir.
 - Web ortamında Gutendex API bağlantısında zaman zaman gecikmeler ve bağlantı sorunları yaşanabilmektedir.
+
+## Ekran Görüntüleri
+
+### Giriş Ekranı
+
+<p>
+  <img src="screenshots/login.png" alt="Login Page" width="220">
+</p>
+
+### Ana Sayfa ve Kitap Arama
+
+<p>
+  <img src="screenshots/home.png" alt="Home Screen" width="220">
+  <img src="screenshots/search.png" alt="Home Screen - Search" width="220">
+</p>
+
+### Kitap Detayı ve Kütüphanem
+
+<p>
+  <img src="screenshots/book_detail.png" alt="Book Details" width="220">
+  <img src="screenshots/my_library.png" alt="My Library" width="220">
+</p>
