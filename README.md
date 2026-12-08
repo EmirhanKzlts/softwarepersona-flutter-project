@@ -54,7 +54,7 @@ Uygulama açıldığında API üzerinden kapak görseli bulunan 200 kitaba kadar
   flutter pub get
 ```
 
-4. Android Emulator'ü oluşturun
+4. Android Emulator'ü oluşturun <br>
 Android Studio üzerinden Device Manager bölümüne giderek bir Android Emulator oluşturun. Mevcut bir emülatörünüz varsa bu adımı atlayabilirsiniz.
 
 5. Kullanılabilir emülatörleri listeleyin
