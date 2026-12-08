@@ -29,7 +29,7 @@ class _BookDetailScreenState extends State<BookDetailScreen> {
                 widget.findBook.formats?.imageJpeg ?? "",
                 width: double.infinity,
                 height: 350,
-                fit: BoxFit.cover,
+                fit: BoxFit.contain,
               ),
 
               Padding(
