@@ -26,8 +26,8 @@ Uygulama, Gutendex API entegrasyonu sayesinde gerçek kitap verilerine, kapak g�
 - Gutendex API
 
 ## API Entegrasyonu
-Uygulamada ücretsiz ve herkese açık olan Gutendex API kullanılmaktadır.
-API adresi: http://gutendex.com/books/
+Uygulamada ücretsiz ve herkese açık olan Gutendex API kullanılmaktadır. <br>
+API adresi: http://gutendex.com/books/ <br>
 Uygulama açıldığında API üzerinden kapak görseli bulunan 200 kitaba kadar veri çekilir. Arama ve filtreleme işlemleri, çekilen kitaplar üzerinden uygulama içerisinde gerçekleştirilir.
 
 ## Kurulum ve Çalıştırma
