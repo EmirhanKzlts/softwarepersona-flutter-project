@@ -91,6 +91,7 @@ flutter emulators --launch <emulator_id>
 ### Kitap Detayı ve Kütüphanem
 
 <p>
-  <img src="screenshots/book_detail.png" alt="Book Details" width="220">
+  <img src="screenshots/book_details_1.png" alt="Book Details 1" width="220">
+  <img src="screenshots/book_details_2.png" alt="Book Details 2" width="220">
   <img src="screenshots/my_library.png" alt="My Library" width="220">
 </p>
