@@ -1,17 +1,46 @@
-# flutter_project
+# Bookies APP
+Flutter ve Dart kullanılarak geliştirilen, kullanıcıların kitapları keşfedebildiği, arayabildiği ve kişisel kütüphanelerine ekleyebildiği bir mobil uygulamadır.
 
-A new Flutter project.
+Uygulama, Gutendex API entegrasyonu sayesinde gerçek kitap verilerine, kapak görsellerine, yazar bilgilerine ve kitap açıklamalarına erişim sağlar.
 
-## Getting Started
+## Özellikler
+- Gutendex API üzerinden 200 kitaba kadar veri çekme
+- Kitap adına göre anlık arama ve filtreleme
+- Kitap detaylarını görüntüleme
+- Kitapları kişisel kütüphaneye ekleme
+- Aynı kitabın tekrar eklenmesini engelleme
+- Kitap kapaklarını görüntüleme
+- Otomatik kayan görsel carousel
 
-This project is a starting point for a Flutter application.
+## Kullanılan Teknolojiler
+- Flutter 3.50.1
+- Dart 3.14.0
 
-A few resources to get you started if this is your first Flutter project:
+## Kullanılan Paketler
+- cupertino_icons: ^1.0.8
+- shared_preferences: ^2.5.6
+- http: ^1.6.0
+- carousel_slider: ^5.1.2
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Kullanılan API
+- Gutendex API
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## API Entegrasyonu
+Uygulamada ücretsiz ve herkese açık olan Gutendex API kullanılmaktadır.
+API adresi: http://gutendex.com/books/
+Uygulama açıldığında API üzerinden kapak görseli bulunan 200 kitaba kadar veri çekilir. Arama ve filtreleme işlemleri, çekilen kitaplar üzerinden uygulama içerisinde gerçekleştirilir.
+
+## Kurulum ve Çalıştırma
+Projeyi çalıştırabilmek için bilgisayarınızda Flutter SDK ve Git kurulu olmalıdır.
+
+1. Projeyi klonlayın
+  git clone https://github.com/EmirhanKzlts/softwarepersona-flutter-project.git
+
+2. Proje dizinine geçin
+  cd softwarepersona-flutter-project
+
+3. Bağımlılıkları yükleyin
+  flutter pub get
+
+4. Uygulamayı çalıştırın
+  flutter run
