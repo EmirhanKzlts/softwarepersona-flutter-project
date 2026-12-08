@@ -31,21 +31,39 @@ API adresi: http://gutendex.com/books/ <br>
 Uygulama açıldığında API üzerinden kapak görseli bulunan 200 kitaba kadar veri çekilir. Arama ve filtreleme işlemleri, çekilen kitaplar üzerinden uygulama içerisinde gerçekleştirilir.
 
 ## Kurulum ve Çalıştırma
-Projeyi çalıştırabilmek için bilgisayarınızda Flutter SDK ve Git kurulu olmalıdır.
+
+### Gereksinimler
+- Flutter SDK
+- Git
+- Android Studio
+- Android SDK
+- Android Emulator
 
 1. Projeyi klonlayın
 ```bash
   git clone https://github.com/EmirhanKzlts/softwarepersona-flutter-project.git
 ```
+
 3. Proje dizinine geçin
 ```bash
   cd softwarepersona-flutter-project
 ```
+
 5. Bağımlılıkları yükleyin
 ```bash
   flutter pub get
 ```
-7. Uygulamayı çalıştırın
+
+6. Android Emulator'ü başlatın
+Android Studio üzerinden Device Manager bölümüne giderek bir Android Emulator oluşturun ve başlatın.
+
+7. Kullanılabilir cihazları listeleyin
 ```bash
-  flutter run
+flutter emulators
+```
+
+8. Uygulamayı çalıştırın
+
+```bash
+flutter emulators --launch <emulator_id>
 ```
