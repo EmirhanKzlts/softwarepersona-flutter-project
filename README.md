@@ -68,7 +68,7 @@ flutter emulators
 flutter emulators --launch <emulator_id>
 ```
 
-7. Uygulamayı çalıştırın
+7. Uygulamayı çalıştırın <br>
 Emülatör tamamen açıldıktan sonra aşağıdaki komutu çalıştırın.
 ```bash
 flutter run
